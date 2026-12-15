@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Spelling Words</title>
     <link rel="stylesheet" href="CSS/styles.css">
+    <script src="js/spelling.js" defer></script>
 </head>
 
 <body>
@@ -14,7 +15,425 @@
             <h1 class="title">Spelling Words</h1>
         </header>
     </div>
-    <script src="js/custom.js"></script>
-</body>
 
-</html>
+    <main>
+        <div class="card-wrapper pg1">
+            <!-- Page 1, Card 1 -->
+            <div class="card spelling spelling-q1" data-answer="U">
+                <form>
+                    <p>Which letter belongs in the blank?</p>
+                    <p>BEA_TIFUL</p>
+                    <div class="spelling-choices">
+                        <input type="radio" id="T" name="speech" value="T">
+                        <label for="T">T</label>
+                        <br>
+                        <input type="radio" id="U" name="speech" value="U">
+                        <label for="U">U</label>
+                        <br>
+                        <input type="radio" id="E" name="speech" value="E">
+                        <label for="E">E</label>
+                        <br>
+                        <input type="radio" id="A" name="speech" value="A">
+                        <label for="A">A</label>
+                    </div>
+                    <br>
+                    <button type="button" class="answer-check button1">Check</button>
+                    <p class="user-message"></p>
+                    <!-- <button type="button" class="help hbutton1">Need help? Click here.</button> -->
+                    <p class="hmessage hmessage1"></p>
+                </form>
+            </div>
+
+            <!-- Page 1, Card 2 -->
+            <div class="card spelling spelling-q2" data-answer="begining">
+                <form>
+                    <p>Which of these words is spelled INCORRECTLY?</p>
+                    <div class="spelling-choices">
+                        <label for="incorrect1"></label>
+                        <select id="incorrect1" name="incorrect1">
+                            <option value="">--Choose one--</option>
+                            <option value="fossil">fossil</option>
+                            <option value="begining">begining</option>
+                            <option value="mosquito">mosquito</option>
+                            <option value="broccoli">broccoli</option>
+                        </select>
+                    </div>
+                    <br>
+                    <button type="button" class="answer-check button2">Check</button>
+                    <p class="user-message"></p>
+                    <!-- <button type="button" class="help hbutton2">Need help? Click here.</button> -->
+                    <p class="hmessage hmessage2"></p>
+                </form>
+            </div>
+
+            <!-- Page 1, Card 3 -->
+            <div class="card spelling spelling-q3" data-answer="caught">
+                <form>
+                    <p>How do you spell the past tense of catch?</p>
+                    <div class="spelling-choices">
+                        <div>
+                            <label for="caught"></label>
+                            <input type="text" id="caught" name="caught">
+                        </div>
+                        <br>
+                    </div>
+                    <!-- <br> -->
+                    <button type="button" class="answer-check button3">Check</button>
+                    <p class="user-message"></p>
+                    <!-- <button type="button" class="help hbutton3">Need help? Click here.</button> -->
+                    <p class="hmessage hmessage3"></p>
+                </form>
+            </div>
+
+            <!-- Page 1, Card 4 -->
+            <div class="card spelling spelling-q4" data-answer="breakfast">
+                <form>
+                    <p>How do you spell the first meal of the day?</p>
+                    <div class="spelling-choices">
+                        <div>
+                            <label for="breakfast"></label>
+                            <input type="text" id="breakfast" name="breakfast">
+                        </div>
+                        <br>
+                    </div>
+                    <button type="button" class="answer-check button4">Check</button>
+                    <p class="user-message"></p>
+                    <!-- <button type="button" class="help hbutton4">Need help? Click here.</button> -->
+                    <p class="hmessage hmessage4"></p>
+                </form>
+            </div>
+
+            <!-- Page 1, Card 5 -->
+            <div class="card spelling spelling-q5" data-answer="W">
+                <form>
+                    <p>Which letter belongs in the blank?</p>
+                    <p>KNO_LEDGE</p>
+                    <div class="spelling-choices">
+                        <input type="radio" id="U2" name="speech" value="U2">
+                        <label for="U2">U</label>
+                        <br>
+                        <input type="radio" id="A2" name="speech" value="A2">
+                        <label for="A2">A</label>
+                        <br>
+                        <input type="radio" id="L" name="speech" value="L">
+                        <label for="L">L</label>
+                        <br>
+                        <input type="radio" id="W" name="speech" value="W">
+                        <label for="W">W</label>
+                    </div>
+                    <br>
+                    <button type="button" class="answer-check button5">Check</button>
+                    <p class="user-message"></p>
+                    <!-- <button type="button" class="help hbutton5">Need help? Click here.</button> -->
+                    <p class="hmessage hmessage5"></p>
+                </form>
+            </div>
+
+            <!-- Page 1, Card 6 -->
+            <div class="card spelling spelling-q6" data-answer="guittar">
+                <form>
+                    <p>Which of these words is spelled INCORRECTLY?</p>
+                    <div class="spelling-choices">
+                        <label for="incorrect2"></label>
+                        <select id="incorrect2" name="incorrect2">
+                            <option value="">--Choose one--</option>
+                            <option value="guittar">guittar</option>
+                            <option value="twelfth">twelfth</option>
+                            <option value="successful">successful</option>
+                            <option value="scholarship">scholarship</option>
+                        </select>
+                    </div>
+                    <br>
+                    <button type="button" class="answer-check button6">Check</button>
+                    <p class="user-message"></p>
+                    <!-- <button type="button" class="help hbutton6">Need help? Click here.</button> -->
+                    <p class="hmessage hmessage6"></p>
+                </form>
+            </div>
+            <button type="button" class="more-exercises">Click Here For More Exercises</button>
+        </div>
+
+        <div class="card-wrapper pg2">
+            <!-- Page 2, Card 7 -->
+            <div class="card spelling spelling-q7" data-answer="reindeer">
+                <form>
+                    <p>How do you spell the animal that pulls Santa's sleigh?</p>
+                    <div class="spelling-choices">
+                        <div>
+                            <label for="reindeer"></label>
+                            <input type="text" id="reindeer" name="reindeer">
+                        </div>
+                        <br>
+                    </div>
+                    <button type="button" class="answer-check button7">Check</button>
+                    <p class="user-message"></p>
+                    <!-- <button type="button" class="help hbutton4">Need help? Click here.</button> -->
+                    <p class="hmessage hmessage7"></p>
+                </form>
+            </div>
+
+            <!-- Page 2, Card 8 -->
+            <div class="card spelling spelling-q8" data-answer="E2">
+                <form>
+                    <p>Which letter belongs in the blank?</p>
+                    <p>CONS_QUENCE</p>
+                    <div class="spelling-choices">
+                        <input type="radio" id="I" name="speech" value="I">
+                        <label for="I">I</label>
+                        <br>
+                        <input type="radio" id="U3" name="speech" value="U3">
+                        <label for="U3">U</label>
+                        <br>
+                        <input type="radio" id="E2" name="speech" value="E2">
+                        <label for="E2">E</label>
+                        <br>
+                        <input type="radio" id="A3" name="speech" value="A3">
+                        <label for="A3">A</label>
+                    </div>
+                    <br>
+                    <button type="button" class="answer-check button8">Check</button>
+                    <p class="user-message"></p>
+                    <!-- <button type="button" class="help hbutton1">Need help? Click here.</button> -->
+                    <p class="hmessage hmessage8"></p>
+                </form>
+            </div>
+
+            <!-- Page 2, Card 9 -->
+            <div class="card spelling spelling-q9" data-answer="chocalate">
+                <form>
+                    <p>Which of these words is spelled INCORRECTLY?</p>
+                    <div class="spelling-choices">
+                        <label for="incorrect3"></label>
+                        <select id="incorrect3" name="incorrect3">
+                            <option value="">--Choose one--</option>
+                            <option value="sincerely">sincerely</option>
+                            <option value="chocalate">chocalate</option>
+                            <option value="weird">weird</option>
+                            <option value="stomach">stomach</option>
+                        </select>
+                    </div>
+                    <br>
+                    <button type="button" class="answer-check button9">Check</button>
+                    <p class="user-message"></p>
+                    <!-- <button type="button" class="help hbutton2">Need help? Click here.</button> -->
+                    <p class="hmessage hmessage9"></p>
+                </form>
+            </div>
+
+            <!-- Page 2, Card 10 -->
+            <div class="card spelling spelling-q10" data-answer="fasinating">
+                <form>
+                    <p>Which of these words is spelled INCORRECTLY?</p>
+                    <div class="spelling-choices">
+                        <label for="incorrect4"></label>
+                        <select id="incorrect4" name="incorrect4">
+                            <option value="">--Choose one--</option>
+                            <option value="different">different</option>
+                            <option value="marvelous">marvelous</option>
+                            <option value="enviroment">environment</option>
+                            <option value="fasinating">fasinating</option>
+                        </select>
+                    </div>
+                    <br>
+                    <button type="button" class="answer-check button10">Check</button>
+                    <p class="user-message"></p>
+                    <!-- <button type="button" class="help hbutton2">Need help? Click here.</button> -->
+                    <p class="hmessage hmessage10"></p>
+                </form>
+            </div>
+            <!-- Page 2, Card 11 -->
+            <div class="card spelling spelling-q11" data-answer="license">
+                <form>
+                    <p>How do you spell the card that you need to drive a car?</p>
+                    <div class="spelling-choices">
+                        <div>
+                            <label for="license"></label>
+                            <input type="text" id="license" name="license">
+                        </div>
+                        <br>
+                    </div>
+                    <button type="button" class="answer-check button11">Check</button>
+                    <p class="user-message"></p>
+                    <!-- <button type="button" class="help hbutton4">Need help? Click here.</button> -->
+                    <p class="hmessage hmessage11"></p>
+                </form>
+            </div>
+
+            <!-- Page 2, Card 12 -->
+            <div class="card spelling spelling-q12" data-answer="U4">
+                <form>
+                    <p>Which letter belongs in the blank?</p>
+                    <p>RESTA_RANT</p>
+                    <div class="spelling-choices">
+                        <input type="radio" id="R" name="speech" value="R">
+                        <label for="R">R</label>
+                        <br>
+                        <input type="radio" id="E3" name="speech" value="E3">
+                        <label for="E3">E</label>
+                        <br>
+                        <input type="radio" id="N" name="speech" value="N">
+                        <label for="N">N</label>
+                        <br>
+                        <input type="radio" id="U4" name="speech" value="U4">
+                        <label for="U4">U</label>
+                    </div>
+                    <br>
+                    <button type="button" class="answer-check button12">Check</button>
+                    <p class="user-message"></p>
+                    <!-- <button type="button" class="help hbutton1">Need help? Click here.</button> -->
+                    <p class="hmessage hmessage12"></p>
+                </form>
+            </div>
+            <div>
+                <button type="button" class="more-exercises2">Click Here For More Exercises</button>
+            </div>
+        </div>
+
+        <div class="card-wrapper pg3">
+            <!-- Page 3, Word 1 -->
+            <div class="scrabble-tiles">
+                <div class="scrabble tile1">
+                    <p>N</p>
+                </div>
+                <div class="scrabble tile2">
+                    <p>P</p>
+                </div>
+                <div class="scrabble tile3">
+                    <p>S</p>
+                </div>
+                <div class="scrabble tile4">
+                    <p>L</p>
+                </div>
+                <div class="scrabble tile5">
+                    <p>E</p>
+                </div>
+                <div class="scrabble tile6">
+                    <p>T</p>
+                </div>
+                <div class="scrabble tile7">
+                    <p>A</p>
+                </div>
+            </div>
+            <div class="scrabble-boxes">
+                <form>
+                    <div class="scrabble-box1">
+                        <p>What is a 4-letter word using the letters above?</p>
+                        <input id="guess1" type="text" name="guess1">
+                        <button class="submit submit1" type="button">Check</button>
+                        <p class="message message1"></p>
+                    </div>
+                    <br>
+                    <div class="scrabble-box2">
+                        <p>What is a 5-letter word using the letters above?</p>
+                        <input id="guess2" type="text" name="guess2">
+                        <button class="submit submit2" type="button">Check</button>
+                        <p class="message message2"></p>
+                    </div>
+                    <br>
+                    <div class="scrabble-box3">
+                        <p>What is a 6 or 7-letter word using the letters above?</p>
+                        <input id="guess3" type="text" name="guess3">
+                        <button class="submit submit3" type="button">Check</button>
+                        <p class="message message3"></p>
+                    </div>
+                </form>
+            </div>
+            <!-- Page 3, Word 2 -->
+            <div class="scrabble-tiles scrabble-tiles2">
+                <div class="scrabble tile8">
+                    <p>P</p>
+                </div>
+                <div class="scrabble tile9">
+                    <p>R</p>
+                </div>
+                <div class="scrabble tile10">
+                    <p>T</p>
+                </div>
+                <div class="scrabble tile11">
+                    <p>E</p>
+                </div>
+                <div class="scrabble tile12">
+                    <p>A</p>
+                </div>
+                <div class="scrabble tile13">
+                    <p>H</p>
+                </div>
+                <div class="scrabble tile14">
+                    <p>C</p>
+                </div>
+            </div>
+            <div class="scrabble-boxes">
+                <form>
+                    <div class="scrabble-box4">
+                        <p>What is a 4-letter word using the letters above?</p>
+                        <input id="guess4" type="text" name="guess4">
+                        <button class="submit submit4" type="button">Check</button>
+                        <p class="message message4"></p>
+                    </div>
+                    <br>
+                    <div class="scrabble-box5">
+                        <p>What is a 5-letter word using the letters above?</p>
+                        <input id="guess5" type="text" name="guess5">
+                        <button class="submit submit5" type="button">Check</button>
+                        <p class="message message5"></p>
+                    </div>
+                    <br>
+                    <div class="scrabble-box6">
+                        <p>What is a 6 or 7-letter word using the letters above?</p>
+                        <input id="guess6" type="text" name="guess6">
+                        <button class="submit submit6" type="button">Check</button>
+                        <p class="message message6"></p>
+                    </div>
+                </form>
+            </div>
+            <!-- Page 3, Word 3 -->
+            <div class="scrabble-tiles scrabble-tiles3">
+                <div class="scrabble tile15">
+                    <p>N</p>
+                </div>
+                <div class="scrabble tile16">
+                    <p>S</p>
+                </div>
+                <div class="scrabble tile17">
+                    <p>O</p>
+                </div>
+                <div class="scrabble tile18">
+                    <p>M</p>
+                </div>
+                <div class="scrabble tile19">
+                    <p>R</p>
+                </div>
+                <div class="scrabble tile20">
+                    <p>T</p>
+                </div>
+                <div class="scrabble tile21">
+                    <p>E</p>
+                </div>
+            </div>
+            <div class="scrabble-boxes">
+                <form>
+                    <div class="scrabble-box7">
+                        <p>What is a 4-letter word using the letters above?</p>
+                        <input id="guess7" type="text" name="guess7">
+                        <button class="submit submit7" type="button">Check</button>
+                        <p class="message message7"></p>
+                    </div>
+                    <br>
+                    <div class="scrabble-box8">
+                        <p>What is a 5-letter word using the letters above?</p>
+                        <input id="guess8" type="text" name="guess8">
+                        <button class="submit submit8" type="button">Check</button>
+                        <p class="message message8"></p>
+                    </div>
+                    <br>
+                    <div class="scrabble-box9">
+                        <p>What is a 6 or 7-letter word using the letters above?</p>
+                        <input id="guess9" type="text" name="guess9">
+                        <button class="submit submit9" type="button">Check</button>
+                        <p class="message message9"></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+</body>

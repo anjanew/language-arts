@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Parts of Speech</title>
     <link rel="stylesheet" href="CSS/styles.css">
+    <script src="js/speech.js" defer></script>
 </head>
 
 <body>
@@ -16,136 +17,413 @@
     </div>
 
     <main>
-        <div class="card-wrapper">
-            <!-- <div class="card speech" data-answer="sew">
+        <div class="card-wrapper pg1">
+            <!-- Page 1, Card 1 -->
+            <div class="card speech speech-q1" data-answer="blue">
                 <form>
-                    <p class="speech-q1">Which of these words is not a NOUN?</p>
+                    <p>Which of these words is not an ADVERB?</p>
                     <div class="speech-choices">
-                        <input type="radio" id="bear" name="speech" value="bear">
-                        <label for="bear">bear</label>
+                        <input type="radio" id="behind" name="speech" value="behind">
+                        <label for="behind">behind</label>
                         <br>
-                        <input type="radio" id="joy" name="speech" value="joy">
-                        <label for="joy">joy</label>
+                        <input type="radio" id="quickly" name="speech" value="quickly">
+                        <label for="quickly">quickly</label>
                         <br>
-                        <input type="radio" id="sew" name="speech" value="sew">
-                        <label for="sew">sew</label>
+                        <input type="radio" id="always" name="speech" value="always">
+                        <label for="always">always</label>
                         <br>
-                        <input type="radio" id="girl" name="speech" value="girl">
-                        <label for="girl">girl</label>
+                        <input type="radio" id="blue" name="speech" value="blue">
+                        <label for="blue">blue</label>
                     </div>
-
-                    <button type="button" class="answer-check">Check</button>
+                    <br>
+                    <button type="button" class="answer-check button1">Check</button>
                     <p class="user-message"></p>
+                    <button type="button" class="help hbutton1">Need help? Click here.</button>
+                    <p class="hmessage hmessage1"></p>
                 </form>
             </div>
 
-            <div class="card speech" answer="owl">
+            <!-- Page 1, Card 2 -->
+            <div class="card speech speech-q2" data-answer="teacher">
                 <form>
-                    <p class="speech-q2">Which of these words is not an ADJECTIVE?</p>
+                    <p>Which of these words is not a PRONOUN?</p>
                     <div class="speech-choices">
-                        <input type="radio" id="big" name="speech" value="big">
-                        <label for="big">big</label>
+                        <input type="radio" id="teacher" name="speech" value="teacher">
+                        <label for="teacher">teacher</label>
                         <br>
-                        <input type="radio" id="calm" name="speech" value="calm">
-                        <label for="calm">calm</label>
+                        <input type="radio" id="we" name="speech" value="we">
+                        <label for="we">we</label>
                         <br>
-                        <input type="radio" id="bold" name="speech" value="bold">
-                        <label for="bold">bold</label>
+                        <input type="radio" id="someone" name="speech" value="someone">
+                        <label for="someone">someone</label>
                         <br>
-                        <input type="radio" id="owl" name="speech" value="owl">
-                        <label for="owl">owl</label>
+                        <input type="radio" id="myself" name="speech" value="myself">
+                        <label for="myself">myself</label>
                     </div>
-                    <button type="button" class="answer-check">Check</button>
+                    <br>
+                    <button type="button" class="answer-check button2">Check</button>
                     <p class="user-message"></p>
+                    <button type="button" class="help hbutton2">Need help? Click here.</button>
+                    <p class="hmessage hmessage2"></p>
                 </form>
             </div>
 
-            <div class="card speech" answer="cold">
+            <!-- Page 1, Card 3 -->
+            <div class="card speech speech-q3" data-answer="balance">
                 <form>
-                    <p class="speech-q3">Which of these words is not a VERB?</p>
+                    <p>Which of these words can be both a NOUN and a VERB?</p>
                     <div class="speech-choices">
-                        <input type="radio" id="belong" name="speech" value="belong">
-                        <label for="belong">belong</label>
+                        <input type="radio" id="child" name="speech" value="child">
+                        <label for="child">child</label>
                         <br>
-                        <input type="radio" id="cold" name="speech" value="cold">
-                        <label for="cold">cold</label>
+                        <input type="radio" id="understand" name="speech" value="understand">
+                        <label for="understand">understand</label>
                         <br>
-                        <input type="radio" id="beg" name="speech" value="beg">
-                        <label for="beg">beg</label>
+                        <input type="radio" id="balance" name="speech" value="balance">
+                        <label for="balance">balance</label>
                         <br>
-                        <input type="radio" id="write" name="speech" value="write">
-                        <label for="write">write</label>
+                        <input type="radio" id="city" name="speech" value="city">
+                        <label for="city">city</label>
                     </div>
-                    <button type="button" class="answer-check">Check</button>
+                    <br>
+                    <button type="button" class="answer-check button3">Check</button>
                     <p class="user-message"></p>
+                    <button type="button" class="help hbutton3">Need help? Click here.</button>
+                    <p class="hmessage hmessage3"></p>
                 </form>
             </div>
 
-            <div class="card speech" answer="knit">
+            <!-- Page 1, Card 4 -->
+            <div class="card speech speech-q4" data-answer="fluffy">
                 <form>
-                    <p class="speech-q4">Which of these words is not a NOUN?</p>
+                    <p>Which of these words is not an ADVERB?</p>
                     <div class="speech-choices">
-                        <input type="radio" id="house" name="speech" value="house">
-                        <label for="house">house</label>
+                        <input type="radio" id="lazily" name="speech" value="lazily">
+                        <label for="lazily">lazily</label>
                         <br>
-                        <input type="radio" id="truth" name="speech" value="truth">
-                        <label for="truth">truth</label>
+                        <input type="radio" id="fluffy" name="speech" value="fluffy">
+                        <label for="fluffy">fluffy</label>
                         <br>
-                        <input type="radio" id="shoe" name="speech" value="shoe">
-                        <label for="shoe">shoe</label>
+                        <input type="radio" id="sometimes" name="speech" value="sometimes">
+                        <label for="sometimes">sometimes</label>
                         <br>
-                        <input type="radio" id="knit" name="speech" value="knit">
-                        <label for="knit">knit</label>
+                        <input type="radio" id="slowly" name="speech" value="slowly">
+                        <label for="slowly">slowly</label>
                     </div>
-                    <button type="button" class="answer-check">Check</button>
+                    <br>
+                    <button type="button" class="answer-check button4">Check</button>
                     <p class="user-message"></p>
+                    <button type="button" class="help hbutton4">Need help? Click here.</button>
+                    <p class="hmessage hmessage4"></p>
                 </form>
             </div>
 
-            <div class="card speech" answer="horse">
+            <!-- Page 1, Card 5 -->
+            <div class="card speech speech-q5" data-answer="inn">
                 <form>
-                    <p class="speech-q5">Which of these words is not an ADJECTIVE?</p>
+                    <p>Which of these words is not a PREPOSITION?</p>
                     <div class="speech-choices">
-                        <input type="radio" id="ill" name="speech" value="ill">
-                        <label for="ill">ill</label>
+                        <input type="radio" id="beneath" name="speech" value="beneath">
+                        <label for="beneath">beneath</label>
                         <br>
-                        <input type="radio" id="kind" name="speech" value="kind">
-                        <label for="kind">kind</label>
+                        <input type="radio" id="among" name="speech" value="among">
+                        <label for="among">among</label>
                         <br>
-                        <input type="radio" id="horse" name="speech" value="horse">
-                        <label for="horse">horse</label>
+                        <input type="radio" id="inside" name="speech" value="inside">
+                        <label for="inside">inside</label>
                         <br>
-                        <input type="radio" id="old" name="speech" value="old">
-                        <label for="old">old</label>
+                        <input type="radio" id="inn" name="speech" value="inn">
+                        <label for="inn">inn</label>
                     </div>
-                    <button type="button" class="answer-check">Check</button>
+                    <br>
+                    <button type="button" class="answer-check button5">Check</button>
                     <p class="user-message"></p>
+                    <button type="button" class="help hbutton5">Need help? Click here.</button>
+                    <p class="hmessage hmessage5"></p>
                 </form>
             </div>
 
-            <div class="card speech">
+            <!-- Page 1, Card 6 -->
+            <div class="card speech speech-q6" data-answer="answer">
                 <form>
-                    <p class="speech-q6">Which of these words is not a VERB?</p>
-                    <div class="speech-choices" answer="pond">
-                        <input type="radio" id="have" name="speech" value="have">
-                        <label for="have">have</label>
+                    <p>Which of these words can be both a NOUN and a VERB?</p>
+                    <div class="speech-choices">
+                        <input type="radio" id="television" name="speech" value="television">
+                        <label for="television">television</label>
                         <br>
-                        <input type="radio" id="swim" name="speech" value="swim">
-                        <label for="swim">swim</label>
+                        <input type="radio" id="answer" name="speech" value="answer">
+                        <label for="answer">answer</label>
                         <br>
-                        <input type="radio" id="was" name="speech" value="was">
-                        <label for="was">was</label>
+                        <input type="radio" id="protect" name="speech" value="protect">
+                        <label for="protect">protect</label>
                         <br>
-                        <input type="radio" id="pond" name="speech" value="pond">
-                        <label for="pond">pond</label>
+                        <input type="radio" id="courage" name="speech" value="courage">
+                        <label for="courage">courage</label>
                     </div>
-                    <button type="button" class="answer-check">Check</button>
+                    <br>
+                    <button type="button" class="answer-check button6">Check</button>
                     <p class="user-message"></p>
+                    <button type="button" class="help hbutton6">Need help? Click here.</button>
+                    <p class="hmessage hmessage6"></p>
                 </form>
-            </div> -->
+            </div>
+            <button type="button" class="more-exercises">Click Here For More Exercises</button>
+        </div>
+
+
+        <div class="card-wrapper pg2">
+            <!-- Page 2, Card 7 -->
+            <div class="card speech speech-q7" data-answer="stay">
+                <form>
+                    <p>Which of these words is not a BEING VERB?</p>
+                    <div class="speech-choices">
+                        <input type="radio" id="am" name="speech" value="am">
+                        <label for="am">am</label>
+                        <br>
+                        <input type="radio" id="been" name="speech" value="been">
+                        <label for="been">been</label>
+                        <br>
+                        <input type="radio" id="stay" name="speech" value="stay">
+                        <label for="stay">stay</label>
+                        <br>
+                        <input type="radio" id="is" name="speech" value="is">
+                        <label for="is">is</label>
+                    </div>
+                    <br>
+                    <button type="button" class="answer-check button7">Check</button>
+                    <p class="user-message"></p>
+                    <button type="button" class="help hbutton7">Need help? Click here.</button>
+                    <p class="hmessage hmessage7"></p>
+                </form>
+            </div>
+
+            <!-- Page 2, Card 8 -->
+            <div class="card speech speech-q8" data-answer="students">
+                <form>
+                    <p>Which of these words is not a POSSESSIVE NOUN?</p>
+                    <div class="speech-choices">
+                        <input type="radio" id="students" name="speech" value="students">
+                        <label for="students">students</label>
+                        <br>
+                        <input type="radio" id="people's" name="speech" value="people's">
+                        <label for="people's">people's</label>
+                        <br>
+                        <input type="radio" id="dogs'" name="speech" value="dogs'">
+                        <label for="dogs'">dogs'</label>
+                        <br>
+                        <input type="radio" id="Emily's" name="speech" value="Emily's">
+                        <label for="Emily's">Emily's</label>
+                    </div>
+                    <br>
+                    <button type="button" class="answer-check button8">Check</button>
+                    <p class="user-message"></p>
+                    <button type="button" class="help hbutton8">Need help? Click here.</button>
+                    <p class="hmessage hmessage8"></p>
+                </form>
+            </div>
+
+            <!-- Page 2, Card 9 -->
+            <div class="card speech speech-q9" data-answer="wagon">
+                <form>
+                    <p>Which of these words is not an ABSTRACT NOUN?</p>
+                    <div class="speech-choices">
+                        <input type="radio" id="freedom" name="speech" value="freedom">
+                        <label for="freedom">freedom</label>
+                        <br>
+                        <input type="radio" id="wagon" name="speech" value="wagon">
+                        <label for="wagon">wagon</label>
+                        <br>
+                        <input type="radio" id="luck" name="speech" value="luck">
+                        <label for="luck">luck</label>
+                        <br>
+                        <input type="radio" id="honesty" name="speech" value="honesty">
+                        <label for="honesty">honesty</label>
+                    </div>
+                    <br>
+                    <button type="button" class="answer-check button9">Check</button>
+                    <p class="user-message"></p>
+                    <button type="button" class="help hbutton9">Need help? Click here.</button>
+                    <p class="hmessage hmessage9"></p>
+                </form>
+            </div>
+
+            <!-- Page 2, Card 10 -->
+            <div class="card speech speech-q10" data-answer="bravery">
+                <form>
+                    <p>Which of these words is not a CONCRETE NOUN?</p>
+                    <div class="speech-choices">
+                        <input type="radio" id="smoke" name="speech" value="smoke">
+                        <label for="smoke">smoke</label>
+                        <br>
+                        <input type="radio" id="mountain" name="speech" value="mountain">
+                        <label for="mountain">mountain</label>
+                        <br>
+                        <input type="radio" id="shadow" name="speech" value="shadow">
+                        <label for="shadow">shadow</label>
+                        <br>
+                        <input type="radio" id="bravery" name="speech" value="bravery">
+                        <label for="bravery">bravery</label>
+                    </div>
+                    <br>
+                    <button type="button" class="answer-check button10">Check</button>
+                    <p class="user-message"></p>
+                    <button type="button" class="help hbutton10">Need help? Click here.</button>
+                    <p class="hmessage hmessage10"></p>
+                </form>
+            </div>
+
+            <!-- Page 2, Card 11 -->
+            <div class="card speech speech-q11" data-answer="others'">
+                <form>
+                    <p>Which of these words is not a PLURAL NOUN?</p>
+                    <div class="speech-choices">
+                        <input type="radio" id="geese" name="speech" value="geese">
+                        <label for="geese">geese</label>
+                        <br>
+                        <input type="radio" id="classes" name="speech" value="classes">
+                        <label for="classes">classes</label>
+                        <br>
+                        <input type="radio" id="others'" name="speech" value="others'">
+                        <label for="others'">others'</label>
+                        <br>
+                        <input type="radio" id="trains" name="speech" value="trains">
+                        <label for="trains">trains</label>
+                    </div>
+                    <br>
+                    <button type="button" class="answer-check button11">Check</button>
+                    <p class="user-message"></p>
+                    <button type="button" class="help hbutton11">Need help? Click here.</button>
+                    <p class="hmessage hmessage11"></p>
+                </form>
+            </div>
+
+            <!-- Page 2, Card 12 -->
+            <div class="card speech speech-q12" data-answer="now">
+                <form>
+                    <p>Which of these words is not a COORDINATING CONJUNCTION?</p>
+                    <div class="speech-choices">
+                        <input type="radio" id="nor" name="speech" value="nor">
+                        <label for="nor">nor</label>
+                        <br>
+                        <input type="radio" id="yet" name="speech" value="yet">
+                        <label for="yet">yet</label>
+                        <br>
+                        <input type="radio" id="but" name="speech" value="but">
+                        <label for="but">but</label>
+                        <br>
+                        <input type="radio" id="now" name="speech" value="now">
+                        <label for="now">now</label>
+                    </div>
+                    <br>
+                    <button type="button" class="answer-check button12">Check</button>
+                    <p class="user-message"></p>
+                    <button type="button" class="help hbutton12">Need help? Click here.</button>
+                    <p class="hmessage hmessage12"></p>
+                </form>
+            </div>
+            <button type="button" class="more-exercises2">Click Here For More Exercises</button>
+        </div>
+
+        <div class="card-wrapper pg3">
+            <!-- Page 3 -->
+            <form id="form">
+                <!-- Past-tense verb 1 -->
+                <div class="row">
+                    <label for="pastVerb1">A past-tense verb</label>
+                    <input type="text" id="pastVerb1" name="pastVerb1">
+                </div>
+                <br>
+                <!-- Noun 1 -->
+                <div>
+                    <label for="noun1">A noun</label>
+                    <input type="text" id="noun1" name="noun1">
+                </div>
+                <br>
+                <!-- Noun 2	 -->
+                <div>
+                    <label for="noun2">A noun</label>
+                    <input type="text" id="noun2" name="noun2">
+                </div>
+                <br>
+                <!-- Adjective  -->
+                <div>
+                    <label for="adjective1">An adjective</label>
+                    <input type="text" id="adjective1" name="adjective1">
+                </div>
+                <br>
+                <!-- Person -->
+                <div>
+                    <label for="celebrity">A celebrity</label>
+                    <input type="text" id="celebrity" name="celebrity">
+                </div>
+                <br>
+                <!-- Verb -->
+                <div>
+                    <label for="verb">A verb</label>
+                    <input type="text" id="verb" name="verb">
+                </div>
+                <br>
+                <!-- Food -->
+                <div>
+                    <label for="food">A food</label>
+                    <input type="text" id="food" name="food">
+                </div>
+                <br>
+                <!-- Room -->
+                <div>
+                    <label for="room">A room in the house</label>
+                    <input type="text" id="room" name="room">
+                </div>
+                <br>
+                <!-- Adjective 2 -->
+                <div>
+                    <label for="adjective2">An adjective</label>
+                    <input type="text" id="adjective2" name="adjective2">
+                </div>
+                <br>
+                <!-- Past-tense verb 2 -->
+                <div>
+                    <label for="pastVerb2">A past-tense verb</label>
+                    <input type="text" id="pastVerb2" name="pastVerb2">
+                </div>
+                <br>
+                <!-- Exclamation -->
+                <div>
+                    <label for="exclamation">A word someone yells when surprised or shocked</label>
+                    <input type="text" id="exclamation" name="exclamation">
+                </div>
+                <br>
+                <!-- Adjective 3 -->
+                <div>
+                    <label for="adjective3">An adjective</label>
+                    <input type="text" id="adjective3" name="adjective3">
+                </div>
+                <br>
+                <!-- Smell -->
+                <div>
+                    <label for="smell">Something that smells bad</label>
+                    <input type="text" id="smell" name="smell">
+                </div>
+                <br>
+                <!-- Plural noun -->
+                <div>
+                    <label for="pluralNoun">A plural noun</label>
+                    <input type="text" id="pluralNoun" name="pluralNoun">
+                </div>
+                <br>
+                <!-- Noun 3 -->
+                <div>
+                    <label for="noun3">A noun</label>
+                    <input type="text" id="noun3" name="noun3">
+                </div>
+                <br>
+                <!-- Submit Button	 -->
+                <button type="submit">Submit</button>
+            </form>
+
+            <div class="mad-libs-story"></div>
         </div>
     </main>
-    <script src="js/custom.js"></script>
 </body>
 
 </html>
