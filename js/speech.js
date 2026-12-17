@@ -176,6 +176,7 @@ function loadPageTwo() {
   pageOne.style.display = "none";
   pageTwo.style.display = "flex";
   moreButton.style.display = "none";
+  moreButton2.style.display = "block";
 }
 
 moreButton.addEventListener("click", loadPageTwo);
@@ -352,8 +353,7 @@ const moreButton2 = document.querySelector(".more-exercises2");
 const pageThree = document.querySelector(".pg3");
 
 function loadPageThree() {
-  pageOne.style.display = "none";
-  pageTwo.style.display = "flex";
+  pageTwo.style.display = "none";
   moreButton2.style.display = "none";
   pageThree.style.display = "block";
 }
