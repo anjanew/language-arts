@@ -110,6 +110,7 @@ function loadPageTwo() {
   pageOne.style.display = "none";
   pageTwo.style.display = "flex";
   moreButton.style.display = "none";
+  moreButton2.style.display = "block";
 }
 
 moreButton.addEventListener("click", loadPageTwo);
