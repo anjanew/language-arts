@@ -217,14 +217,14 @@ function checkCard12() {
 
 button12.addEventListener("click", checkCard12);
 
-// Page 2, More Button
-const moreButton2 = document.querySelector(".more-exercises2");
-const pageThree = document.querySelector(".pg3");
+// // Page 2, More Button
+// const moreButton2 = document.querySelector(".more-exercises2");
+// const pageThree = document.querySelector(".pg3");
 
-function loadPageThree() {
-  pageTwo.style.display = "none";
-  moreButton2.style.display = "none";
-  pageThree.style.display = "flex";
-}
+// function loadPageThree() {
+//   pageTwo.style.display = "none";
+//   moreButton2.style.display = "none";
+//   pageThree.style.display = "flex";
+// }
 
-moreButton2.addEventListener("click", loadPageThree);
+// moreButton2.addEventListener("click", loadPageThree);
