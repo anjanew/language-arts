@@ -15,16 +15,6 @@ function checkCard1() {
 
 button1.addEventListener("click", checkCard1);
 
-// const helpButtonOne = document.querySelector(".hbutton1");
-// const helpMessageOne = document.querySelector(".hmessage1");
-// let helpButtonOneMessage = "An adverb is a word that describes a verb, adjective or another adverb."
-
-// function help1() {
-//   helpMessageOne.textContent = helpButtonOneMessage;
-// }
-
-// helpButtonOne.addEventListener("click", help1);
-
 // Page 1, Card 2
 const card2 = document.querySelector(".spelling-q2");
 const button2 = document.querySelector(".button2");
@@ -41,16 +31,6 @@ function checkCard2() {
 }
 
 button2.addEventListener("click", checkCard2);
-
-// const helpButtonTwo = document.querySelector(".hbutton2");
-// const helpMessageTwo = document.querySelector(".hmessage2");
-// let helpButtonTwoMessage = "A pronoun is a word that takes the place of a noun."
-
-// function help2() {
-//   helpMessageTwo.textContent = helpButtonTwoMessage;
-// }
-
-// helpButtonTwo.addEventListener("click", help2);
 
 // Page 1, Card 3
 const card3 = document.querySelector(".spelling-q3");
@@ -69,16 +49,6 @@ function checkCard3() {
 
 button3.addEventListener("click", checkCard3);
 
-// const helpButtonThree = document.querySelector(".hbutton3");
-// const helpMessageThree = document.querySelector(".hmessage3");
-// let helpButtonThreeMessage = "A noun is a person, place, thing or idea. A verb is an action word."
-
-// function help3() {
-//   helpMessageThree.textContent = helpButtonThreeMessage;
-// }
-
-// helpButtonThree.addEventListener("click", help3);
-
 // Page 1, Card 4
 const card4 = document.querySelector(".spelling-q4");
 const button4 = document.querySelector(".button4");
@@ -95,16 +65,6 @@ function checkCard4() {
 }
 
 button4.addEventListener("click", checkCard4);
-
-// const helpButtonFour = document.querySelector(".hbutton4");
-// const helpMessageFour = document.querySelector(".hmessage4");
-// let helpButtonFourMessage = "An adverb is a word that describes a verb, adjective or another adverb."
-
-// function help4() {
-//   helpMessageFour.textContent = helpButtonFourMessage;
-// }
-
-// helpButtonFour.addEventListener("click", help4);
 
 // Page 1, Card 5
 const card5 = document.querySelector(".spelling-q5");
@@ -123,16 +83,6 @@ function checkCard5() {
 
 button5.addEventListener("click", checkCard5);
 
-// const helpButtonFive = document.querySelector(".hbutton5");
-// const helpMessageFive = document.querySelector(".hmessage5");
-// let helpButtonFiveMessage = "A preposition is a word that links words by showing time, place or position."
-
-// function help5() {
-//   helpMessageFive.textContent = helpButtonFiveMessage;
-// }
-
-// helpButtonFive.addEventListener("click", help5);
-
 // Page 1, Card 6
 const card6 = document.querySelector(".spelling-q6");
 const button6 = document.querySelector(".button6");
@@ -149,16 +99,6 @@ function checkCard6() {
 }
 
 button6.addEventListener("click", checkCard6);
-
-// const helpButtonSix = document.querySelector(".hbutton6");
-// const helpMessageSix = document.querySelector(".hmessage6");
-// let helpButtonSixMessage = "A noun is a person, place, thing or idea. A verb is an action word."
-
-// function help6() {
-//   helpMessageSix.textContent = helpButtonSixMessage;
-// }
-
-// helpButtonSix.addEventListener("click", help6);
 
 // Page 1, More Button
 const moreButton = document.querySelector(".more-exercises");
@@ -191,16 +131,6 @@ function checkCard7() {
 
 button7.addEventListener("click", checkCard7);
 
-// const helpButtonSeven = document.querySelector(".hbutton7");
-// const helpMessageSeven = document.querySelector(".hmessage7");
-// let helpButtonSevenMessage = "A being verb tells what a subject is, was or will be."
-
-// function help7() {
-//   helpMessageSeven.textContent = helpButtonSevenMessage;
-// }
-
-// helpButtonSeven.addEventListener("click", help7);
-
 // Page 2, Card 8
 const card8 = document.querySelector(".spelling-q8");
 const button8 = document.querySelector(".button8");
@@ -217,16 +147,6 @@ function checkCard8() {
 }
 
 button8.addEventListener("click", checkCard8);
-
-// const helpButtonEight = document.querySelector(".hbutton8");
-// const helpMessageEight = document.querySelector(".hmessage8");
-// let helpButtonEightMessage = "A possessive noun shows ownership, belonging, or a close relationship."
-
-// function help8() {
-//   helpMessageEight.textContent = helpButtonEightMessage;
-// }
-
-// helpButtonEight.addEventListener("click", help8);
 
 // Page 2, Card 9
 const card9 = document.querySelector(".spelling-q9");
@@ -245,16 +165,6 @@ function checkCard9() {
 
 button9.addEventListener("click", checkCard9);
 
-// const helpButtonNine = document.querySelector(".hbutton9");
-// const helpMessageNine = document.querySelector(".hmessage9");
-// let helpButtonNineMessage = "An abstract noun is a thing that you can't touch."
-
-// function help9() {
-//   helpMessageNine.textContent = helpButtonNineMessage;
-// }
-
-// helpButtonNine.addEventListener("click", help9);
-
 // Page 2, Card 10
 const card10 = document.querySelector(".spelling-q10");
 const button10 = document.querySelector(".button10");
@@ -271,16 +181,6 @@ function checkCard10() {
 }
 
 button10.addEventListener("click", checkCard10);
-
-// const helpButtonTen = document.querySelector(".hbutton10");
-// const helpMessageTen = document.querySelector(".hmessage10");
-// let helpButtonTenMessage = "A concrete noun is a physical thing that you can see, hear or touch."
-
-// function help10() {
-//   helpMessageTen.textContent = helpButtonTenMessage;
-// }
-
-// helpButtonTen.addEventListener("click", help10);
 
 // Page 2, Card 11
 const card11 = document.querySelector(".spelling-q11");
@@ -299,16 +199,6 @@ function checkCard11() {
 
 button11.addEventListener("click", checkCard11);
 
-// const helpButtonEleven = document.querySelector(".hbutton11");
-// const helpMessageEleven = document.querySelector(".hmessage11");
-// let helpButtonElevenMessage = "A plural noun is more than one person, place, thing or idea."
-
-// function help11() {
-//   helpMessageEleven.textContent = helpButtonElevenMessage;
-// }
-
-// helpButtonEleven.addEventListener("click", help11);
-
 // Page 2, Card 12
 const card12 = document.querySelector(".spelling-q12");
 const button12 = document.querySelector(".button12");
@@ -325,16 +215,6 @@ function checkCard12() {
 }
 
 button12.addEventListener("click", checkCard12);
-
-// const helpButtonTwelve = document.querySelector(".hbutton12");
-// const helpMessageTwelve = document.querySelector(".hmessage12");
-// let helpButtonTwelveMessage = "A coordinating conjunction is a word that connects words, phrases or independent clauses. (FANBOYS)"
-
-// function help12() {
-//   helpMessageTwelve.textContent = helpButtonTwelveMessage;
-// }
-
-// helpButtonTwelve.addEventListener("click", help12);
 
 // Page 2, More Button
 const moreButton2 = document.querySelector(".more-exercises2");
@@ -371,6 +251,15 @@ let validWordsOne = [
   "east",
   "sale",
   "lean",
+  "snap",
+  "span",
+  "step",
+  "pest",
+  "leap",
+  "late",
+  "seal",
+  "pens",
+  "taps",
 ];
 
 const boxOne = document.querySelector("#guess1");
@@ -407,6 +296,9 @@ let validWordsTwo = [
   "leant",
   "slant",
   "tales",
+  "slept",
+  "plans",
+  "pants",
 ];
 
 const boxTwo = document.querySelector("#guess2");
@@ -433,6 +325,9 @@ let validWordsThree = [
   "pastel",
   "plants",
   "panels",
+  "petals",
+  "planes",
+  "palest",
 ];
 
 const boxThree = document.querySelector("#guess3");
@@ -477,6 +372,11 @@ let validWordsFour = [
   "tear",
   "tech",
   "trap",
+  "arch",
+  "cape",
+  "pare",
+  "peat",
+  "hart",
 ];
 
 const boxFour = document.querySelector("#guess4");
@@ -510,6 +410,11 @@ let validWordsFive = [
   "retch",
   "teach",
   "trace",
+  "caper",
+  "taper",
+  "crept",
+  "cater",
+  "hater",
 ];
 
 const boxFive = document.querySelector("#guess5");
@@ -566,6 +471,11 @@ let validWordsSeven = [
   "tome",
   "some",
   "sort",
+  "nose",
+  "most",
+  "norm",
+  "toes",
+  "sent",
 ];
 
 const boxSeven = document.querySelector("#guess7");
@@ -597,6 +507,11 @@ let validWordsEight = [
   "toner",
   "tomes",
   "motes",
+  "notes",
+  "tones",
+  "omens",
+  "rents",
+  "mores",
 ];
 
 const boxEight = document.querySelector("#guess8");
@@ -614,7 +529,16 @@ function wordEight() {
 
 buttonEight.addEventListener("click", wordEight);
 
-let validWordsNine = ["mentor", "sermon", "tenors", "toners", "monster"];
+let validWordsNine = [
+  "mentor",
+  "sermon",
+  "tenors",
+  "toners",
+  "monster",
+  "metros",
+  "mentor",
+  "mentors",
+];
 
 const boxNine = document.querySelector("#guess9");
 const buttonNine = document.querySelector(".submit9");

@@ -100,10 +100,28 @@ h3 {
 }
 
 .spelling {
-  text-align: left;
+  text-align: center;
 }
 
 .spelling-choices {
+  font-size: 18px;
+  display: inline-block;
+}
+
+.homophones {
+  text-align: left;
+}
+
+.homonym-choices {
+  font-size: 18px;
+  display: inline-block;
+}
+
+.vocab {
+  text-align: left;
+}
+
+.vocab-choices {
   font-size: 18px;
   display: inline-block;
 }
@@ -140,10 +158,6 @@ button:hover {
   display: none;
 }
 
-.pg3 {
-  display: none;
-}
-
 .help {
   background-color: var(--cream);
   color: var(--forest-green);
@@ -159,6 +173,7 @@ button:hover {
   text-align: center;
   padding-top: 1rem;
   color: #1e3d59;
+  display: none;
 }
 
 #form {
@@ -186,6 +201,7 @@ button:hover {
   padding: 1rem;
   margin-top: 1rem;
   font-size: 20px;
+  display: none;
 }
 
 .more-exercises2:hover {
@@ -220,7 +236,9 @@ justify-content: center; */
   padding-top: 1rem;
 }
 
-.submit3 {
+.submit3,
+.submit6,
+.submit9 {
   margin-bottom: 1rem;
 }
 

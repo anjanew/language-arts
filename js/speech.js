@@ -353,9 +353,9 @@ const pageThree = document.querySelector(".pg3");
 
 function loadPageThree() {
   pageOne.style.display = "none";
-  pageTwo.style.display = "none";
+  pageTwo.style.display = "flex";
   moreButton2.style.display = "none";
-  pageThree.style.display = "flex";
+  pageThree.style.display = "block";
 }
 
 moreButton2.addEventListener("click", loadPageThree);
@@ -392,6 +392,7 @@ function onFormSubmit(event) {
 
   let story = document.createElement("p");
   story.textContent = sentence;
+  madLibsStory.textContent = "";
   madLibsStory.appendChild(story);
 }
 form.addEventListener("submit", onFormSubmit);
